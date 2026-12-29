@@ -266,6 +266,36 @@ export const cases = [
       { value: '2', label: 'Bella Astillah & Misha Omar', sub: 'Headline performers', icon: 'users' },
     ],
     photos: ['/assets/cases/ecoshop-sos-01.webp', '/assets/cases/ecoshop-sos-02.webp', '/assets/cases/ecoshop-sos-03.webp', '/assets/cases/ecoshop-sos-04.webp', '/assets/cases/ecoshop-sos-05.webp', '/assets/cases/ecoshop-sos-06.webp', '/assets/cases/ecoshop-sos-07.webp'] },
+  { n: '16', client: 'BSH Home Appliances', title: 'Gaggenau Product Launch 2026', headline: "The Art of Precision, Brought to Life", category: 'Brand Activation', hidden: true, photo: '/assets/cases/gaggenau-launch-cover.webp',
+    challenge: 'Launch Gaggenau’s Expressive, Minimalistic and Vario Cooling collections in a live showroom setting — delivering a premium guest journey across two sessions while balancing reveal theatre, brand heritage, culinary craft and personalised hospitality.',
+    experience: 'We transformed the Inspiration Haus into a connected brand world. Guests moved from a heritage-led arrival experience into the product reveal, then through Chef James Won’s live gourmet showcase and a personalised tea-discovery experience. Every touchpoint was designed to make Gaggenau’s precision tangible — from the arrival transfer through to the take-home moment.',
+    impact: 'The launch delivered both sessions and kept the guest experience moving even as live agenda changes emerged. A 16 × 8 ft heritage wall became more than event scenery: it was retained in the showroom as an ongoing brand asset.',
+    metrics: [
+      { value: '3', label: 'New Collections Launched', sub: 'Expressive, Minimalistic & Vario Cooling', icon: 'screen' },
+      { value: '68', label: 'Personalised Tea Tins', sub: 'Across 2 showroom sessions in one day', icon: 'users' },
+      { value: '1', label: 'Chef James Won', sub: 'Live gourmet showcase', icon: 'trend' },
+    ],
+    photos: ['/assets/cases/gaggenau-launch-01.webp', '/assets/cases/gaggenau-launch-02.webp', '/assets/cases/gaggenau-launch-03.webp', '/assets/cases/gaggenau-launch-04.webp', '/assets/cases/gaggenau-launch-05.webp', '/assets/cases/gaggenau-launch-06.webp', '/assets/cases/gaggenau-launch-07.webp', '/assets/cases/gaggenau-launch-08.webp'] },
+  { n: '17', client: 'PETRONAS Dagangan Berhad', title: 'PDB Rainforest Challenge', headline: "Fuelled by Community Spirit", category: 'Brand Activation', hidden: true, photo: '/assets/cases/pdb-rfc-cover.webp',
+    challenge: 'Deliver an on-ground campaign experience for the PDB Rainforest Challenge while coordinating event-day promotion, PETRONAS station outreach, branded materials and logistics across multiple locations.',
+    experience: 'We built a campaign ecosystem that connected the event with PETRONAS station activity across Kelantan. The delivery included booth promoters, event supervision, campaign car stickers, branded diesel flags, photo-op assets, caps and printed materials — all supported by a detailed logistics plan spanning 42 station drop-off points.',
+    impact: 'The result was a visible, community-facing activation that carried the campaign beyond the main event site, creating branded touchpoints for participants and station audiences across the region.',
+    metrics: [
+      { value: '4,800', label: 'Campaign Car Stickers', icon: 'trend' },
+      { value: '42', label: 'PETRONAS Stations', sub: 'Drop-off points across Kelantan', icon: 'globe' },
+      { value: '14', label: 'Branded Assets', sub: '4 diesel flags & 10 photo-op assets', icon: 'screen' },
+    ],
+    photos: ['/assets/cases/pdb-rfc-01.webp', '/assets/cases/pdb-rfc-02.webp', '/assets/cases/pdb-rfc-03.webp', '/assets/cases/pdb-rfc-04.webp', '/assets/cases/pdb-rfc-05.webp', '/assets/cases/pdb-rfc-06.webp', '/assets/cases/pdb-rfc-07.webp'] },
+  { n: '18', client: 'Nestlé', title: 'Nescafé Projek Hidupkan Duniamu', headline: "Ambition, Activated", category: 'Brand Activation', hidden: true, photo: '/assets/cases/nescafe-phd-cover.webp',
+    challenge: 'Bring Nescafé Projek Hidupkan Duniamu to a high-footfall career fair in a way that could connect with students and fresh graduates, spark conversations about their ambitions and encourage them to take the next step towards their future.',
+    experience: 'We created an engaging career-fair activation with a branded sampling counter, backdrop and flyers. The team combined project engagement with Nescafé RTD Indulgence sampling, using the product moment to draw visitors in and open a conversation around career aspirations, personal growth and entrepreneurial possibilities.',
+    impact: 'The activation reached a predominantly student and early-career audience from across Malaysia, combining meaningful programme engagement with product trial in one high-energy environment.',
+    metrics: [
+      { value: '1,000', label: 'Projek Hidupkan Duniamu Engagements', icon: 'users' },
+      { value: '800', label: 'Cups Sampled', sub: 'Nescafé RTD Indulgence', icon: 'trend' },
+      { value: '18–30', label: 'Primary Audience Age', sub: 'Graduan Aspire, KLCC', icon: 'calendar' },
+    ],
+    photos: ['/assets/cases/nescafe-phd-01.webp', '/assets/cases/nescafe-phd-02.webp', '/assets/cases/nescafe-phd-03.webp', '/assets/cases/nescafe-phd-04.webp'] },
 ];
 
 // Cases featured in the homepage "Selected Cases" slider only. The /work page
